@@ -1,0 +1,137 @@
+{
+  "nodes": [
+    {
+      "id": "g0",
+      "type": "group",
+      "label": "Game Logic and UI",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 400,
+      "color": "1"
+    },
+    {
+      "id": "n_main_gameloop",
+      "type": "file",
+      "file": "gameLoop.md",
+      "x": 20,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_main_message",
+      "type": "file",
+      "file": "message.md",
+      "x": 220,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_main_our_snake",
+      "type": "file",
+      "file": "our_snake.md",
+      "x": 20,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_main_show_score",
+      "type": "file",
+      "file": "show_score.md",
+      "x": 220,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g1",
+      "type": "group",
+      "label": "Project Configuration and CI",
+      "x": 680,
+      "y": 0,
+      "width": 600,
+      "height": 400,
+      "color": "2"
+    },
+    {
+      "id": "n_readme_pygame_snake",
+      "type": "file",
+      "file": "Pygame Snake.md",
+      "x": 700,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_workflows_ci_python_ci",
+      "type": "file",
+      "file": "Python CI.md",
+      "x": 900,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_requirements_pygame",
+      "type": "file",
+      "file": "pygame.md",
+      "x": 700,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_main_our_snake_main_gameloop",
+      "fromNode": "n_main_our_snake",
+      "toNode": "n_main_gameloop",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_main_message_main_gameloop",
+      "fromNode": "n_main_message",
+      "toNode": "n_main_gameloop",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_main_show_score_main_gameloop",
+      "fromNode": "n_main_show_score",
+      "toNode": "n_main_gameloop",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_main_gameloop_main_gameloop",
+      "fromNode": "n_main_gameloop",
+      "toNode": "n_main_gameloop",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_main_gameloop_readme_pygame_snake",
+      "fromNode": "n_main_gameloop",
+      "toNode": "n_readme_pygame_snake",
+      "label": "references [INFERRED]"
+    },
+    {
+      "id": "e_main_gameloop_workflows_ci_python_ci",
+      "fromNode": "n_main_gameloop",
+      "toNode": "n_workflows_ci_python_ci",
+      "label": "references [INFERRED]"
+    },
+    {
+      "id": "e_workflows_ci_python_ci_requirements_pygame",
+      "fromNode": "n_workflows_ci_python_ci",
+      "toNode": "n_requirements_pygame",
+      "label": "references [INFERRED]"
+    },
+    {
+      "id": "e_readme_pygame_snake_requirements_pygame",
+      "fromNode": "n_readme_pygame_snake",
+      "toNode": "n_requirements_pygame",
+      "label": "references [EXTRACTED]"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "colorGroups": [
+    {
+      "query": "tag:#community/Game_Logic_and_UI",
+      "color": {
+        "a": 1,
+        "rgb": 5142951
+      }
+    },
+    {
+      "query": "tag:#community/Project_Configuration_and_CI",
+      "color": {
+        "a": 1,
+        "rgb": 15896107
+      }
+    }
+  ]
+}
