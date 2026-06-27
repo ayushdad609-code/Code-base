@@ -1,0 +1,213 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {
+    "hyperedges": [
+      {
+        "id": "main_pygame_display_access",
+        "label": "Pygame Display Globals Usage",
+        "nodes": [
+          "main_our_snake",
+          "main_message",
+          "main_show_score",
+          "main_gameloop"
+        ],
+        "relation": "participate_in",
+        "confidence": "INFERRED",
+        "confidence_score": 0.95,
+        "source_file": "main.py"
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "label": "our_snake",
+      "file_type": "code",
+      "source_file": "main.py",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "main_our_snake",
+      "community": 0,
+      "norm_label": "our_snake"
+    },
+    {
+      "label": "message",
+      "file_type": "code",
+      "source_file": "main.py",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "main_message",
+      "community": 0,
+      "norm_label": "message"
+    },
+    {
+      "label": "show_score",
+      "file_type": "code",
+      "source_file": "main.py",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "main_show_score",
+      "community": 0,
+      "norm_label": "show_score"
+    },
+    {
+      "label": "gameLoop",
+      "file_type": "code",
+      "source_file": "main.py",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "main_gameloop",
+      "community": 0,
+      "norm_label": "gameloop"
+    },
+    {
+      "label": "Python CI",
+      "file_type": "document",
+      "source_file": ".github/workflows/ci.yml",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "workflows_ci_python_ci",
+      "community": 1,
+      "norm_label": "python ci"
+    },
+    {
+      "label": "Pygame Snake",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "readme_pygame_snake",
+      "community": 1,
+      "norm_label": "pygame snake"
+    },
+    {
+      "label": "pygame",
+      "file_type": "concept",
+      "source_file": "requirements.txt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "requirements_pygame",
+      "community": 1,
+      "norm_label": "pygame"
+    }
+  ],
+  "links": [
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "main.py",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "main_gameloop",
+      "target": "main_our_snake"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "main.py",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "main_gameloop",
+      "target": "main_message"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "main.py",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "main_gameloop",
+      "target": "main_show_score"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "main.py",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "main_gameloop",
+      "target": "main_gameloop"
+    },
+    {
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "readme_pygame_snake",
+      "target": "main_gameloop"
+    },
+    {
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": ".github/workflows/ci.yml",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "workflows_ci_python_ci",
+      "target": "main_gameloop"
+    },
+    {
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": ".github/workflows/ci.yml",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "workflows_ci_python_ci",
+      "target": "requirements_pygame"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "readme_pygame_snake",
+      "target": "requirements_pygame"
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "main_pygame_display_access",
+      "label": "Pygame Display Globals Usage",
+      "nodes": [
+        "main_our_snake",
+        "main_message",
+        "main_show_score",
+        "main_gameloop"
+      ],
+      "relation": "participate_in",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "main.py"
+    }
+  ]
+}

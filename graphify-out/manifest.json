@@ -1,0 +1,22 @@
+{
+  "/data/data/com.termux/files/home/Code-base/main.py": {
+    "mtime": 1780524710.3497505,
+    "ast_hash": "00e578db0037fb64be9b51ec6cbb84b0",
+    "semantic_hash": "00e578db0037fb64be9b51ec6cbb84b0"
+  },
+  "/data/data/com.termux/files/home/Code-base/.github/workflows/ci.yml": {
+    "mtime": 1780524694.5537505,
+    "ast_hash": "e71874e2895d87eb5a955b448b7fc008",
+    "semantic_hash": "e71874e2895d87eb5a955b448b7fc008"
+  },
+  "/data/data/com.termux/files/home/Code-base/README.md": {
+    "mtime": 1780524694.5577505,
+    "ast_hash": "9f0300e86064929754524d39799a2162",
+    "semantic_hash": "9f0300e86064929754524d39799a2162"
+  },
+  "/data/data/com.termux/files/home/Code-base/requirements.txt": {
+    "mtime": 1780524694.5577505,
+    "ast_hash": "abcfec02fc5f020bd7f54669964ffac9",
+    "semantic_hash": "abcfec02fc5f020bd7f54669964ffac9"
+  }
+}
